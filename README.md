@@ -195,6 +195,13 @@ expensewise/
 - User accounts with authentication
 - Docker setup and online demo
 
-## License
-
+## 📜 License
+ 
 MIT. See [LICENSE](LICENSE).
+
+
+## 👩‍💻 Author
+
+Nethmi Fernando
+
+GitHub: @hiranyafernando164-lang
